@@ -11,6 +11,7 @@
 I'm a data analyst and software developer with hands-on experience building end-to-end machine learning solutions, NLP pipelines, and business intelligence dashboards. During my internship at CodTech IT Solutions, I built and deployed a predictive attrition model achieving 90% ROC-AUC, served via a live Streamlit application.
 
 I enjoy turning messy datasets into clear insights — and clean code into working products.
+
 ---
 
 ## 🛠 Tech Stack
